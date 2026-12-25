@@ -1,0 +1,14 @@
+# Built program (the leading slash matches only this folder's top level)
+/traymon*
+
+# Go test and profiling output
+*.test
+*.out
+*.prof
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
